@@ -5,5 +5,5 @@ Our website is based on a small container that has important information that re
 This is a table of contents that will be throughout this project.
 
 - [Documentation](https://github.com/Michael-Liendo/todo-list-app/wiki/Documentation)
-- [Contributing to Todo-List-App](https://github.com/Michael-Liendo/todo-list-app/wiki/Contributing)
+- [Contributing to Todo-List-App](https://github.com/Michael-Liendo/todo-list-app/wiki/Contributing-to-Todo-list-app)
 - [License](https://github.com/Michael-Liendo/todo-list-app/wiki/License)
