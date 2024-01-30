@@ -1,5 +1,3 @@
-# Contributing to todo-list-app
-
 We welcome contributions from the community to improve and enhance the **todo-list-app** project. If you're interested in contributing, please follow these guidelines:
 
 ## Getting Started
